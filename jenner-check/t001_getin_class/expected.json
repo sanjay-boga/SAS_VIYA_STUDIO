@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-02T04:23:04.984061Z",
+  "_captured_run_id": "r_c26a868635b441b4aa3f3af2181d5b72",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Library GETIN assigned path=./.",
+    "NOTE: The data set GETIN.CLASS has 19 observations and 5 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

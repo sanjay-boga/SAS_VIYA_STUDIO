@@ -1,0 +1,1 @@
+{"bundle":"t001_getin_class","source_file":"TEST_GIT.sas","source_blob_sha":"a20b6562eac02b06168f9f7796619e9362c3d1a0","source_commit":"ae1d260e46761d9e28a7404a1a8190ee1b803a35","notes":"Copies SASHELP.CLASS into the GETIN library; only the libname path was redirected from the Viya home folder to ./."}

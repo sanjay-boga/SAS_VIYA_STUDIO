@@ -1,0 +1,5 @@
+Libname GETIN "./";
+
+DATA GETIN.CLASS;
+SET SASHELP.CLASS;
+RUN;
